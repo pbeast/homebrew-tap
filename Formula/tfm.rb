@@ -2,13 +2,13 @@
 class Tfm < Formula
   desc "Two-panel terminal file manager in the spirit of FAR"
   homepage "https://github.com/pbeast/tfm"
-  version "0.2.1"
+  version "0.3.0"
   if Hardware::CPU.arm?
-    url "https://github.com/pbeast/tfm/releases/download/v0.2.1/tfm-macos-arm64.tar.gz"
-    sha256 "c7e6942fca73fec93f68c189f919b83dc3dbc68769f042f732c9bfc4da1e7376"
+    url "https://github.com/pbeast/tfm/releases/download/v0.3.0/tfm-macos-arm64.tar.gz"
+    sha256 "7eb2e43b1572533b4318a4a378dadfe9dca7e649abf4f111622efad8c59f8b19"
   else
-    url "https://github.com/pbeast/tfm/releases/download/v0.2.1/tfm-macos-x64.tar.gz"
-    sha256 "b1cbc034d2fdcf150c19eca7cb989f1f8e82ec42c91a30acee034bee25be4e75"
+    url "https://github.com/pbeast/tfm/releases/download/v0.3.0/tfm-macos-x64.tar.gz"
+    sha256 "71906bd349367a6b4d5a3173b75882e61784bf9df69b5b849a2ded7a072008e9"
   end
   license "MIT"
 
